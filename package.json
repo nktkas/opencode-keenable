@@ -1,0 +1,7 @@
+{
+  "name": "@nktkas/opencode-keenable",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./mod.ts"
+}
