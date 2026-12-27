@@ -8,7 +8,7 @@ An [OpenCode](https://opencode.ai) plugin that makes the built-in `websearch` an
 1. Add the plugin to [OpenCode](https://opencode.ai/docs) 2.4+:
 
    ```sh
-   opencode plugin add github:nktkas/opencode-keenable
+   opencode plugin add github:nktkas/opencode-keenable#main
    ```
 
 2. Choose Keenable for searches in `~/.config/opencode/opencode.jsonc`:
@@ -27,12 +27,6 @@ Without a [key](https://app.keenable.ai/console/api-keys), you share the
 ```sh
 opencode service set env KEENABLE_API_KEY <key>
 opencode service restart
-```
-
-### Update
-
-```sh
-opencode plugin update github:nktkas/opencode-keenable
 ```
 
 ## Differences from Keenable's plugin and MCP server
